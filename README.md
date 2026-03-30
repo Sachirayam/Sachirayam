@@ -15,7 +15,7 @@ Hi! I’m Sara, a developer who loves crafting beautiful interfaces and building
 
 - 🌐 Built full‑stack apps while studying ASP.NET Core + React
 
-- 🎓 Graduated from Frontend at "EC Utbildning"
+- 🎓 Graduated from my Frontend program 
 
 - 📘 Took multiple Udemy courses on JavaScript, React, and C#
 
