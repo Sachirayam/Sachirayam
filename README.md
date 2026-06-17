@@ -41,7 +41,7 @@ She writes code like a calm, elegant, mysterious woman… until something breaks
 
 ##
 ### Connect with me
-[Linkedin](https://www.linkedin.com/in/s-achiraya-h/) • [Reddit](https://www.reddit.com/u/Sachirayam/s/fNKuA6xQ5q) • [Portfolio](https://beacons.ai/sachirayam) • [My favorite course](https://scrimba.com/?via=u43c7ef8)
+[Linkedin](https://www.linkedin.com/in/s-achiraya-h/) • [Reddit](https://www.reddit.com/u/Sachirayam/s/fNKuA6xQ5q) • [Portfolio](https://linktr.ee/sachirayam) • [My favorite course](https://scrimba.com/?via=u43c7ef8)
 
 ----
 
